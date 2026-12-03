@@ -226,6 +226,20 @@
       "verweise": []
     },
     {
+      "id": "methode-interaktionsablaeufe-modellieren",
+      "url": "/presentations/screendesign-und-visuelle-kommunikation/methode-interaktionsablaeufe-modellieren/",
+      "titel": "Interaktionsabläufe modellieren",
+      "typ": "Methode",
+      "gruppe": "Konstruieren",
+      "thema": null,
+      "status": "ok",
+      "tiefe": "können",
+      "kurzsatz": "Ein Storyboard zeigt einen Weg. Ablaufkarten zeigen alle, auch die, an die niemand gedacht hat",
+      "begriffe": ["Ablaufkarten","Zustand","Ereignis","Ohne Eingabe","Journey Map","Service Blueprint"],
+      "inhalt": ["Was passiert, wenn niemand etwas tut?","Herkunft: Journey Map und Service Blueprint","Das Raster: Spalten und sechs Zeilen","Zwei Regeln","Beispiel Fahrkartenautomat","Gemeinsame Übung: Pfandautomat"],
+      "verweise": []
+    },
+    {
       "id": "methode-interface-inventar",
       "url": "/presentations/screendesign-und-visuelle-kommunikation/methode-interface-inventar/",
       "titel": "Interface-Inventar",
@@ -1413,6 +1427,20 @@
       "kurzsatz": "Fünf Minuten falten, dann fliegen",
       "begriffe": [],
       "inhalt": ["Papierflieger-Langflugwettbewerb"],
+      "verweise": []
+    },
+    {
+      "id": "rahmen-projekt-2026",
+      "url": "/presentations/screendesign-und-visuelle-kommunikation/rahmen-projekt-2026/",
+      "titel": "Projektkickoff 2026",
+      "typ": "Rahmen",
+      "gruppe": null,
+      "thema": null,
+      "status": "ok",
+      "tiefe": null,
+      "kurzsatz": "Kickoff des Projekts WS 26/27: Installation zum Cranach Digital Archive",
+      "begriffe": [],
+      "inhalt": ["Die Aufgabe","Das Cranach Digital Archive","Der MultiKnob","Testlabor","Ablaufkarten und erstes Etappenziel"],
       "verweise": []
     },
     {
