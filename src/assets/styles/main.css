@@ -1752,6 +1752,9 @@ a.is-black:hover {
   text-align: right;
   color: var(--mi-lila);
 }
+.qa-answer {
+  line-height: var(--lh-normal) !important;
+}
 .qa h2 {
   padding: 0;
   padding-bottom: 0;

@@ -963,6 +963,10 @@
     color: var(--mi-lila);
   }
 
+  &-answer {
+    line-height: var(--lh-normal) !important;
+  }
+
   h2 {
     padding: 0;
     padding-bottom: 0;
