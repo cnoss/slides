@@ -1444,6 +1444,34 @@
       "verweise": []
     },
     {
+      "id": "rahmen-projekt-2026-ideen",
+      "url": "/presentations/screendesign-und-visuelle-kommunikation/rahmen-projekt-2026-ideen/",
+      "titel": "Ideen für den Bildvergleich",
+      "typ": "Rahmen",
+      "gruppe": null,
+      "thema": null,
+      "status": "ok",
+      "tiefe": null,
+      "kurzsatz": "Projekt WS 26/27: Interaktionsideen für den Bildvergleich, nah am Bild statt App",
+      "begriffe": [],
+      "inhalt": ["Museum statt zu Hause","Nah am Bild statt App","Durch das Bild sehen","Geführt entdecken","Raum und Blick","Motivwahl ohne Liste","Einladen und Ruhe"],
+      "verweise": []
+    },
+    {
+      "id": "rahmen-projekt-2026-leitplanken",
+      "url": "/presentations/screendesign-und-visuelle-kommunikation/rahmen-projekt-2026-leitplanken/",
+      "titel": "Leitplanken für das Interaktionskonzept",
+      "typ": "Rahmen",
+      "gruppe": null,
+      "thema": null,
+      "status": "ok",
+      "tiefe": null,
+      "kurzsatz": "Projekt WS 26/27: 45 Leitplanken, wie sich die Installation anfühlen soll",
+      "begriffe": ["Leitplanke"],
+      "inhalt": ["Leitplanke oder Lösung?","Das Bild im Mittelpunkt","Einladen","Anfangen","Regler und Pult","Orientierung und Rückweg","Erkunden und Verstehen","Zuschauende und Gruppen","Für alle","Gehen","Auswahl für den Workshop (Christian, 17.12.)","Spannungen","Ihre Auswahl"],
+      "verweise": []
+    },
+    {
       "id": "rahmen-typografie",
       "url": "/presentations/screendesign-und-visuelle-kommunikation/rahmen-typografie/",
       "titel": "Typografie",
